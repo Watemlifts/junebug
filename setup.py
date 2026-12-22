@@ -25,8 +25,8 @@ setup(
         'pyasn1',
         'klein<=17.10.0',
         'jsonschema',
-        'treq<20.4.1',  # https://github.com/twisted/treq/issues/303
-        'Twisted>=20.3.0,<21.0.0',
+        'treq<26.7.1',  # https://github.com/twisted/treq/issues/303
+        'Twisted>=20.3.0,<27.0.0',
         'vumi>=0.6.19',
         'confmodel',
         'PyYAML',
